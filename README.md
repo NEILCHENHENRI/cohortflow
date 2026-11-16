@@ -69,7 +69,7 @@ The test suite does not require real MIMIC data or a running model server. Custo
 
 - **Authors:** Neil Chen, Adrian Serapio, Hanxue Gu, Evan Lee, Kang Wang, Yang Yang
 - **Paper title:** CohortFlow: A Steerable Clinical Cohort Curation Agent with Localized Semantic Correction
-- **Paper URL:** TODO
+- **Paper URL:** https://arxiv.org/abs/2610.36100
 - **Repository URL:** https://github.com/NEILCHENHENRI/cohortflow
 
 If you use CohortFlow in research, please cite the associated paper once its citation is added here. Citation is requested separately from the code license.
